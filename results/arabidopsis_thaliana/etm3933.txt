@@ -1,0 +1,102 @@
+mfe:-46.76 mfe_ratio:1.00 type:m tme:PERFECT
+                                           
+miR3933       3'..GGCUCAGCAGUAAAACGAAGA..5'
+                  :::::::::::::::::::::    
+perfectmatch  5'..CCGAGUCGUCAUUUUGCUUCU..3'
+
+mfe:-36.54 mfe_ratio:0.78 type:ix tme:I7G10-11X1G11
+                           2        0             
+miR3933       3'..GGCUCAGCAGU-------AAAACGAAGA..5'
+                  ::::::::::        ::::::::::    
+AT4G05050.1   5'..CCGAGUCGUCCUCGUCUUUUUUGCUUCU..3'
+
+mfe:-32.62 mfe_ratio:0.70 type:x tme:X2G9-10
+                             0 8           
+miR3933       3'..GGCUCAGCAGUAAAACGAAGA..5'
+                   ::::::::::   :::::.     
+AT5G26030.1   5'..GCGAGUCGUCAGA-UGCUUUC..3'
+
+mfe:-32.62 mfe_ratio:0.70 type:x tme:X2G9-10
+                             0 8           
+miR3933       3'..GGCUCAGCAGUAAAACGAAGA..5'
+                   ::::::::::   :::::.     
+AT5G26030.2   5'..GCGAGUCGUCAGA-UGCUUUC..3'
+
+mfe:-32.32 mfe_ratio:0.69 type:i tme:I5G7-8
+                               8     7          
+miR3933       3'..GGCUCAGCAGUAAA-----ACGAAGA..5'
+                   ::.:::::..:::     ::::::     
+AT5G59750.1   5'..ACGGGUCGUUGUUUGAUUCUGCUUCG..3'
+
+mfe:-32.32 mfe_ratio:0.69 type:i tme:I5G7-8
+                               8     7          
+miR3933       3'..GGCUCAGCAGUAAA-----ACGAAGA..5'
+                   ::.:::::..:::     ::::::     
+AT5G59750.2   5'..ACGGGUCGUUGUUUGAUUCUGCUUCG..3'
+
+mfe:-32.32 mfe_ratio:0.69 type:i tme:I5G7-8
+                               8     7          
+miR3933       3'..GGCUCAGCAGUAAA-----ACGAAGA..5'
+                   ::.:::::..:::     ::::::     
+AT5G59750.3   5'..ACGGGUCGUUGUUUGAUUCUGCUUCG..3'
+
+mfe:-32.14 mfe_ratio:0.69 type:i tme:I2G11-12
+                           2  1              
+miR3933       3'..GGCUCAGCAG--UAAAACGAAGA..5'
+                    ::::::::  ::::::.::::    
+AT5G18200.1   5'..AUGAGUCGUCUCAUUUUGUUUCU..3'
+
+mfe:-31.18 mfe_ratio:0.67 type:dx tme:D2G8-9X1G10
+                     8 7      0 8           
+miR3933       3'..GGCU-CAGCAGUAAAACGAAGA..5'
+                  :::: ::::::.   :::::::    
+AT3G15640.1   5'..CCGAUGUCGUCGC--UGCUUCU..3'
+
+mfe:-31.18 mfe_ratio:0.67 type:dx tme:D2G8-9X1G10
+                     8 7      0 8           
+miR3933       3'..GGCU-CAGCAGUAAAACGAAGA..5'
+                  :::: ::::::.   :::::::    
+AT3G15640.2   5'..CCGAUGUCGUCGC--UGCUUCU..3'
+
+mfe:-31.13 mfe_ratio:0.67 type:i tme:I1G8-9
+                         4 2    8           
+miR3933       3'..GGCUCAGCAGUAA-AACGAAGA..5'
+                  ::::::: ::    :::::::     
+AT5G18670.1   5'..CCGAGUCCUCUCCGUUGCUUCA..3'
+
+mfe:-30.76 mfe_ratio:0.66 type:x tme:X2G8-9
+                              98 6         
+miR3933       3'..GGCUCAGCAGUAAAACGAAGA..5'
+                  :::.::::::.:  : :::::    
+AT3G50340.1   5'..CCGGGUCGUCGUCGU-CUUCU..3'
+
+mfe:-30.75 mfe_ratio:0.66 type:i tme:I7G11-12
+                           2       1              
+miR3933       3'..GGCUCAGCAG-------UAAAACGAAGA..5'
+                   :::::.::.       ::::::::::     
+AT3G24630.1   5'..ACGAGUUGUUAGAAGUGAUUUUGCUUCC..3'
+
+mfe:-30.75 mfe_ratio:0.66 type:i tme:I7G11-12
+                           2       1              
+miR3933       3'..GGCUCAGCAG-------UAAAACGAAGA..5'
+                   :::::.::.       ::::::::::     
+AT3G24630.2   5'..ACGAGUUGUUAGAAGUGAUUUUGCUUCC..3'
+
+mfe:-30.51 mfe_ratio:0.65 type:i tme:I1G7-8
+                        5    4     8 7          
+miR3933       3'..GGCUCAG----CAGUAAA-ACGAAGA..5'
+                   :::::.    ::::::: ::::::     
+AT4G17380.1   5'..UCGAGUUCUUUGUCAUUUCUGCUUCA..3'
+
+mfe:-30.51 mfe_ratio:0.65 type:i tme:I1G7-8
+                        5    4     8 7          
+miR3933       3'..GGCUCAG----CAGUAAA-ACGAAGA..5'
+                   :::::.    ::::::: ::::::     
+AT4G17380.2   5'..UCGAGUUCUUUGUCAUUUCUGCUUCA..3'
+
+mfe:-30.45 mfe_ratio:0.65 type:d tme:D2G10-11
+                            10     4       
+miR3933       3'..GGCUCAGCAGUAAAACGAAGA..5'
+                  ::::::.:::  ::::: :::    
+AT3G23190.1   5'..CCGAGUUGUC--UUUGCAUCU..3'
+

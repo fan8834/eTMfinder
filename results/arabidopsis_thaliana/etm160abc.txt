@@ -1,0 +1,774 @@
+mfe:-56.53 mfe_ratio:1.00 type:m tme:PERFECT
+                                           
+miR160abc     3'..ACCGUAUGUCCCUCGGUCCGU..5'
+                  :::::::::::::::::::::    
+perfectmatch  5'..UGGCAUACAGGGAGCCAGGCA..3'
+
+mfe:-45.15 mfe_ratio:0.80 type:i tme:I2G8-9
+                             0   8           
+miR160abc     3'..ACCGUAUGUCCCU--CGGUCCGU..5'
+                   ::::::..:::   ::::::::    
+AT2G17050.1   5'..AGGCAUAUGGGGUAUGCCAGGCA..3'
+
+mfe:-45.15 mfe_ratio:0.80 type:i tme:I2G8-9
+                             0   8           
+miR160abc     3'..ACCGUAUGUCCCU--CGGUCCGU..5'
+                   ::::::..:::   ::::::::    
+AT2G17050.2   5'..AGGCAUAUGGGGUAUGCCAGGCA..3'
+
+mfe:-45.15 mfe_ratio:0.80 type:i tme:I2G8-9
+                             0   8           
+miR160abc     3'..ACCGUAUGUCCCU--CGGUCCGU..5'
+                   ::::::..:::   ::::::::    
+AT2G17050.3   5'..AGGCAUAUGGGGUAUGCCAGGCA..3'
+
+mfe:-42.67 mfe_ratio:0.75 type:i tme:I2G11-12
+                           2  1              
+miR160abc     3'..ACCGUAUGUC--CCUCGGUCCGU..5'
+                  ::::::..::  ::::::.:::     
+AT5G18570.1   5'..UGGCAUGUAGUUGGAGCCGGGCU..3'
+
+mfe:-42.48 mfe_ratio:0.75 type:i tme:I2G9-10
+                             0  9  6         
+miR160abc     3'..ACCGUAUGUCCC--UCGGUCCGU..5'
+                   :::::.:::::  ::: .::::    
+AT1G29850.2   5'..AGGCAUGCAGGGUAAGCAGGGCA..3'
+
+mfe:-41.03 mfe_ratio:0.73 type:i tme:I1G12-13
+                     8    5 3 2               
+miR160abc     3'..ACCGUA--UGU-CCCUCGGUCCGU..5'
+                   :::    ::: :::::::::::.    
+AT5G20840.1   5'..CGGCCUGAACAAGGGAGCCAGGCG..3'
+
+mfe:-40.49 mfe_ratio:0.72 type:i tme:I3G7-8
+                               8   7    2     
+miR160abc     3'..ACCGUAUGUCCCUC---GGUCCGU..5'
+                   :::.::..:::::   ::::: :    
+AT4G28700.1   5'..AGGCGUAUGGGGAGACUCCAGGGA..3'
+
+mfe:-40.22 mfe_ratio:0.71 type:i tme:I1G11-12I1G13-14
+                      7    32 1              
+miR160abc     3'..ACCGUAUG-UC-CCUCGGUCCGU..5'
+                   ::::    .: :::::::::::    
+AT2G03821.1   5'..AGGCAAGAAGGCGGAGCCAGGCA..3'
+
+mfe:-39.89 mfe_ratio:0.71 type:i tme:I1G7-8I4G9-10
+                             0    98 7          
+miR160abc     3'..ACCGUAUGUCCC----UC-GGUCCGU..5'
+                  ::::.::..:::    .: ::.::::    
+AT1G11340.1   5'..UGGCGUAUGGGGUCAUGGACCGGGCA..3'
+
+mfe:-39.89 mfe_ratio:0.71 type:i tme:I1G7-8I4G9-10
+                             0    98 7          
+miR160abc     3'..ACCGUAUGUCCC----UC-GGUCCGU..5'
+                  ::::.::..:::    .: ::.::::    
+AT1G11340.2   5'..UGGCGUAUGGGGUCAUGGACCGGGCA..3'
+
+mfe:-39.89 mfe_ratio:0.71 type:i tme:I1G7-8I4G9-10
+                             0    98 7          
+miR160abc     3'..ACCGUAUGUCCC----UC-GGUCCGU..5'
+                  ::::.::..:::    .: ::.::::    
+AT1G11340.3   5'..UGGCGUAUGGGGUCAUGGACCGGGCA..3'
+
+mfe:-39.45 mfe_ratio:0.70 type:i tme:I1G10-11
+                     8    3 1 0             
+miR160abc     3'..ACCGUAUGUCC-CUCGGUCCGU..5'
+                  ::: :::: :: ::::..::::    
+AT2G45990.1   5'..UGGGAUACUGGAGAGCUGGGCA..3'
+
+mfe:-39.45 mfe_ratio:0.70 type:i tme:I1G10-11
+                     8    3 1 0             
+miR160abc     3'..ACCGUAUGUCC-CUCGGUCCGU..5'
+                  ::: :::: :: ::::..::::    
+AT2G45990.2   5'..UGGGAUACUGGAGAGCUGGGCA..3'
+
+mfe:-39.45 mfe_ratio:0.70 type:i tme:I1G10-11
+                     8    3 1 0             
+miR160abc     3'..ACCGUAUGUCC-CUCGGUCCGU..5'
+                  ::: :::: :: ::::..::::    
+AT2G45990.3   5'..UGGGAUACUGGAGAGCUGGGCA..3'
+
+mfe:-39.45 mfe_ratio:0.70 type:i tme:I1G10-11
+                     8    3 1 0             
+miR160abc     3'..ACCGUAUGUCC-CUCGGUCCGU..5'
+                  ::: :::: :: ::::..::::    
+AT2G45990.4   5'..UGGGAUACUGGAGAGCUGGGCA..3'
+
+mfe:-39.39 mfe_ratio:0.70 type:i tme:I2G11-12
+                      7    2  1              
+miR160abc     3'..ACCGUAUGUC--CCUCGGUCCGU..5'
+                   ::. :.:::  ::::::::::     
+AT1G22430.1   5'..CGGU-UGCAGAAGGAGCCAGGCU..3'
+
+mfe:-39.39 mfe_ratio:0.70 type:i tme:I2G11-12
+                      7    2  1              
+miR160abc     3'..ACCGUAUGUC--CCUCGGUCCGU..5'
+                   ::. :.:::  ::::::::::     
+AT1G22430.2   5'..CGGU-UGCAGAAGGAGCCAGGCU..3'
+
+mfe:-39.39 mfe_ratio:0.70 type:i tme:I2G11-12
+                      7    2  1              
+miR160abc     3'..ACCGUAUGUC--CCUCGGUCCGU..5'
+                   ::. :.:::  ::::::::::     
+AT1G22430.3   5'..CGGU-UGCAGAAGGAGCCAGGCU..3'
+
+mfe:-39.39 mfe_ratio:0.70 type:i tme:I2G11-12
+                      7    2  1              
+miR160abc     3'..ACCGUAUGUC--CCUCGGUCCGU..5'
+                   ::. :.:::  ::::::::::     
+AT1G22430.4   5'..CGGU-UGCAGAAGGAGCCAGGCU..3'
+
+mfe:-39.39 mfe_ratio:0.70 type:i tme:I2G11-12
+                      7    2  1              
+miR160abc     3'..ACCGUAUGUC--CCUCGGUCCGU..5'
+                   ::. :.:::  ::::::::::     
+AT1G22430.5   5'..CGGU-UGCAGAAGGAGCCAGGCU..3'
+
+mfe:-39.14 mfe_ratio:0.69 type:i tme:I1G6-7I3G8-9
+                              9   87 6         
+miR160abc     3'..ACCGUAUGUCCCU---CG-GUCCGU..5'
+                   ::::::..::::   :. ::::::    
+AT4G36860.1   5'..CGGCAUAUGGGGAUGGGUUCAGGCA..3'
+
+mfe:-39.14 mfe_ratio:0.69 type:i tme:I1G6-7I3G8-9
+                              9   87 6         
+miR160abc     3'..ACCGUAUGUCCCU---CG-GUCCGU..5'
+                   ::::::..::::   :. ::::::    
+AT4G36860.2   5'..CGGCAUAUGGGGAUGGGUUCAGGCA..3'
+
+mfe:-39.14 mfe_ratio:0.69 type:i tme:I1G6-7I3G8-9
+                              9   87 6         
+miR160abc     3'..ACCGUAUGUCCCU---CG-GUCCGU..5'
+                   ::::::..::::   :. ::::::    
+AT4G36860.3   5'..CGGCAUAUGGGGAUGGGUUCAGGCA..3'
+
+mfe:-39.08 mfe_ratio:0.69 type:x tme:X1G11
+                       65   1              
+miR160abc     3'..ACCGUAUGUCCCUCGGUCCGU..5'
+                   ::::  .:: :::::.::::    
+AT2G36990.1   5'..AGGCAGCUAGAGAGCCGGGCA..3'
+
+mfe:-39.06 mfe_ratio:0.69 type:x tme:X2G8-9
+                       6      98           
+miR160abc     3'..ACCGUAUGUCCCUCGGUCCGU..5'
+                   :::: :.::::  ::.::::    
+AT1G79830.1   5'..AGGCAGAUAGGGUCCCGGGCA..3'
+
+mfe:-39.06 mfe_ratio:0.69 type:x tme:X2G8-9
+                       6      98           
+miR160abc     3'..ACCGUAUGUCCCUCGGUCCGU..5'
+                   :::: :.::::  ::.::::    
+AT1G79830.2   5'..AGGCAGAUAGGGUCCCGGGCA..3'
+
+mfe:-39.06 mfe_ratio:0.69 type:x tme:X2G8-9
+                       6      98           
+miR160abc     3'..ACCGUAUGUCCCUCGGUCCGU..5'
+                   :::: :.::::  ::.::::    
+AT1G79830.3   5'..AGGCAGAUAGGGUCCCGGGCA..3'
+
+mfe:-39.06 mfe_ratio:0.69 type:x tme:X2G8-9
+                       6      98           
+miR160abc     3'..ACCGUAUGUCCCUCGGUCCGU..5'
+                   :::: :.::::  ::.::::    
+AT1G79830.4   5'..AGGCAGAUAGGGUCCCGGGCA..3'
+
+mfe:-39.06 mfe_ratio:0.69 type:x tme:X2G8-9
+                       6      98           
+miR160abc     3'..ACCGUAUGUCCCUCGGUCCGU..5'
+                   :::: :.::::  ::.::::    
+AT1G79830.5   5'..AGGCAGAUAGGGUCCCGGGCA..3'
+
+mfe:-39.05 mfe_ratio:0.69 type:i tme:I7G9-10
+                             0       9  6         
+miR160abc     3'..ACCGUAUGUCCC-------UCGGUCCGU..5'
+                  :::..:::::::       .:. .::::    
+AT2G35680.1   5'..UGGUGUACAGGGUGAAAGUGGUGGGGCA..3'
+
+mfe:-39.00 mfe_ratio:0.69 type:i tme:I1G11-12
+                      7    2 1              
+miR160abc     3'..ACCGUAUGUC-CCUCGGUCCGU..5'
+                  :::. ::::: ::::..:::::    
+AT4G34410.1   5'..UGGU-UACAGAGGAGUUAGGCA..3'
+
+mfe:-38.88 mfe_ratio:0.69 type:x tme:X2G10-11
+                        5   10             
+miR160abc     3'..ACCGUAUGUCCCUCGGUCCGU..5'
+                   ::::: :::  .::::::::    
+AT5G58480.1   5'..AGGCAU-CAGAUGGCCAGGCA..3'
+
+mfe:-38.87 mfe_ratio:0.69 type:i tme:I1G10-11
+                       6 5   1 0             
+miR160abc     3'..ACCGUA-UGUCC-CUCGGUCCGU..5'
+                  :::::: .:::: :::...::..    
+AT3G24030.1   5'..UGGCAUUGCAGGUGAGUUGGGUG..3'
+
+mfe:-38.76 mfe_ratio:0.69 type:i tme:I1G9-10I1G12-13
+                      7   3 2 0 9            
+miR160abc     3'..ACCGUAUGU-CCC-UCGGUCCGU..5'
+                   ::: :.:: ::: :::..::::    
+AT2G31660.1   5'..AGGC-UGCAUGGGUAGCUGGGCA..3'
+
+mfe:-38.70 mfe_ratio:0.68 type:i tme:I1G12-13
+                     8    3 2    7          
+miR160abc     3'..ACCGUAUGU-CCCUCGGUCCGU..5'
+                  ::: .:::: ::::: ..:::     
+AT1G17070.1   5'..UGGGGUACAAGGGAGGUGGGCU..3'
+
+mfe:-38.69 mfe_ratio:0.68 type:i tme:I4G10-11
+                       6 5   1    0             
+miR160abc     3'..ACCGUA-UGUCC----CUCGGUCCGU..5'
+                   :::.: .:.::    :::.:::::     
+AT4G10080.1   5'..AGGCGUCGCGGGUGAUGAGUCAGGCU..3'
+
+mfe:-38.60 mfe_ratio:0.68 type:i tme:I1G11-12
+                       6   2 1      4 3      
+miR160abc     3'..ACCGUAUGUC-CCUCGGUC-CGU..5'
+                   :::: .::: ::::::.: ::     
+AT4G16700.1   5'..CGGCA-GCAGCGGAGCCGGAGCC..3'
+
+mfe:-38.60 mfe_ratio:0.68 type:i tme:I1G11-12
+                       6   2 1      4 3      
+miR160abc     3'..ACCGUAUGUC-CCUCGGUC-CGU..5'
+                   :::: .::: ::::::.: ::     
+AT4G16700.2   5'..CGGCA-GCAGCGGAGCCGGAGCC..3'
+
+mfe:-38.57 mfe_ratio:0.68 type:i tme:I2G7-8
+                              9   7  4 3      
+miR160abc     3'..ACCGUAUGUCCCUC--GGUC-CGU..5'
+                   ::..:::.::::   :::: :::    
+AT1G80120.1   5'..AGGUGUACGGGGACUACCAGUGCA..3'
+
+mfe:-38.41 mfe_ratio:0.68 type:i tme:I4G13-14
+                      7       3     7          
+miR160abc     3'..ACCGUAUG----UCCCUCGGUCCGU..5'
+                  :::::       :::::: ::::::    
+AT3G47840.1   5'..UGGCAGUUAUUGAGGGAGGCAGGCA..3'
+
+mfe:-38.28 mfe_ratio:0.68 type:i tme:I2G5-6I1G12-13
+                          3 2     6  5        
+miR160abc     3'..ACCGUAUGU-CCCUCGG--UCCGU..5'
+                    ::::::. ::::::.  :::::    
+AT2G25730.2   5'..AUGCAUACGUGGGAGCUUGAGGCA..3'
+
+mfe:-38.28 mfe_ratio:0.68 type:i tme:I2G5-6I1G12-13
+                          3 2     6  5        
+miR160abc     3'..ACCGUAUGU-CCCUCGG--UCCGU..5'
+                    ::::::. ::::::.  :::::    
+AT2G25730.3   5'..AUGCAUACGUGGGAGCUUGAGGCA..3'
+
+mfe:-38.28 mfe_ratio:0.68 type:i tme:I2G5-6I1G12-13
+                          3 2     6  5        
+miR160abc     3'..ACCGUAUGU-CCCUCGG--UCCGU..5'
+                    ::::::. ::::::.  :::::    
+AT2G25730.4   5'..AUGCAUACGUGGGAGCUUGAGGCA..3'
+
+mfe:-38.27 mfe_ratio:0.68 type:i tme:I4G13-14
+                     8   6 4    3                
+miR160abc     3'..ACCGU--AUG----UCCCUCGGUCCGU..5'
+                   :::   :::    .::::::.::::     
+AT2G16940.1   5'..GGGCCCCUACUCCGGGGGAGCUAGGCG..3'
+
+mfe:-38.27 mfe_ratio:0.68 type:i tme:I4G13-14
+                     8   6 4    3                
+miR160abc     3'..ACCGU--AUG----UCCCUCGGUCCGU..5'
+                   :::   :::    .::::::.::::     
+AT2G16940.2   5'..GGGCCCCUACUCCGGGGGAGCUAGGCG..3'
+
+mfe:-38.27 mfe_ratio:0.68 type:i tme:I4G13-14
+                     8   6 4    3                
+miR160abc     3'..ACCGU--AUG----UCCCUCGGUCCGU..5'
+                   :::   :::    .::::::.::::     
+AT2G16940.3   5'..GGGCCCCUACUCCGGGGGAGCUAGGCG..3'
+
+mfe:-38.27 mfe_ratio:0.68 type:i tme:I4G13-14
+                     8   6 4    3                
+miR160abc     3'..ACCGU--AUG----UCCCUCGGUCCGU..5'
+                   :::   :::    .::::::.::::     
+AT2G16940.4   5'..GGGCCCCUACUCCGGGGGAGCUAGGCG..3'
+
+mfe:-38.27 mfe_ratio:0.68 type:i tme:I4G13-14
+                     8   6 4    3                
+miR160abc     3'..ACCGU--AUG----UCCCUCGGUCCGU..5'
+                   :::   :::    .::::::.::::     
+AT2G16940.5   5'..GGGCCCCUACUCCGGGGGAGCUAGGCG..3'
+
+mfe:-38.24 mfe_ratio:0.68 type:i tme:I2G8-9
+                             0   87          
+miR160abc     3'..ACCGUAUGUCCCU--CGGUCCGU..5'
+                   ::.:::..:::   : ::::::    
+AT4G19520.1   5'..AGGUAUAUGGGGUAUGGCAGGCA..3'
+
+mfe:-38.24 mfe_ratio:0.68 type:i tme:I2G8-9
+                             0   87          
+miR160abc     3'..ACCGUAUGUCCCU--CGGUCCGU..5'
+                   ::.:::..:::   : ::::::    
+AT4G19520.2   5'..AGGUAUAUGGGGUAUGGCAGGCA..3'
+
+mfe:-38.24 mfe_ratio:0.68 type:i tme:I2G8-9
+                             0   87          
+miR160abc     3'..ACCGUAUGUCCCU--CGGUCCGU..5'
+                   ::.:::..:::   : ::::::    
+AT4G19520.3   5'..AGGUAUAUGGGGUAUGGCAGGCA..3'
+
+mfe:-38.24 mfe_ratio:0.68 type:i tme:I2G8-9
+                             0   87          
+miR160abc     3'..ACCGUAUGUCCCU--CGGUCCGU..5'
+                   ::.:::..:::   : ::::::    
+AT4G19520.4   5'..AGGUAUAUGGGGUAUGGCAGGCA..3'
+
+mfe:-38.24 mfe_ratio:0.68 type:i tme:I2G8-9
+                             0   87          
+miR160abc     3'..ACCGUAUGUCCCU--CGGUCCGU..5'
+                   ::.:::..:::   : ::::::    
+AT4G19520.5   5'..AGGUAUAUGGGGUAUGGCAGGCA..3'
+
+mfe:-38.23 mfe_ratio:0.68 type:i tme:I1G6-7I2G10-11
+                       6    1  0  7 6         
+miR160abc     3'..ACCGUAUGUCC--CUCG-GUCCGU..5'
+                  ::::: .:.::  :.:: :.::::    
+ATCG00280.1   5'..UGGCACGCGGGAAGGGCUCGGGCA..3'
+
+mfe:-38.20 mfe_ratio:0.68 type:i tme:I1G11-12
+                           2 1      4 3      
+miR160abc     3'..ACCGUAUGUC-CCUCGGUC-CGU..5'
+                    :::::..: ::::::.: ::     
+AT2G36325.1   5'..UCGCAUAUGGUGGAGCCGGCGCG..3'
+
+mfe:-38.07 mfe_ratio:0.67 type:i tme:I1G5-6
+                    9   7         7  5        
+miR160abc     3'..ACCG--UAUGUCCCUCGG-UCCGU..5'
+                  :::   :::::::::::  :::::    
+AT4G30040.1   5'..UGGAUGAUACAGGGAGCAAAGGCA..3'
+
+mfe:-38.06 mfe_ratio:0.67 type:i tme:I1G11-12
+                       6 4 2 1              
+miR160abc     3'..ACCGUAUGUC-CCUCGGUCCGU..5'
+                  :::..   .: :::::::::::    
+AT4G14320.2   5'..UGGUGGU-GGUGGAGCCAGGCA..3'
+
+mfe:-37.96 mfe_ratio:0.67 type:i tme:I5G6-7
+                       6        7     6         
+miR160abc     3'..ACCGUAUGUCCCUCG-----GUCCGU..5'
+                   ::.: :::::::::     :.:::.    
+AT1G21760.1   5'..CGGUA-ACAGGGAGCUCGCACGGGCG..3'
+
+mfe:-37.96 mfe_ratio:0.67 type:i tme:I5G6-7
+                       6        7     6         
+miR160abc     3'..ACCGUAUGUCCCUCG-----GUCCGU..5'
+                   ::.: :::::::::     :.:::.    
+AT1G21760.2   5'..CGGUA-ACAGGGAGCUCGCACGGGCG..3'
+
+mfe:-37.87 mfe_ratio:0.67 type:i tme:I1G5-6
+                              9    5        
+miR160abc     3'..ACCGUAUGUCCCUCGG-UCCGU..5'
+                   :::.:.::::::    ::::     
+AT5G26742.1   5'..GGGCGUGCAGGGAAAGAAGGCU..3'
+
+mfe:-37.87 mfe_ratio:0.67 type:i tme:I1G5-6
+                              9    5        
+miR160abc     3'..ACCGUAUGUCCCUCGG-UCCGU..5'
+                   :::.:.::::::    ::::     
+AT5G26742.2   5'..GGGCGUGCAGGGAAAGAAGGCU..3'
+
+mfe:-37.87 mfe_ratio:0.67 type:i tme:I1G5-6
+                              9    5        
+miR160abc     3'..ACCGUAUGUCCCUCGG-UCCGU..5'
+                   :::.:.::::::    ::::     
+AT5G26742.3   5'..GGGCGUGCAGGGAAAGAAGGCU..3'
+
+mfe:-37.86 mfe_ratio:0.67 type:i tme:I1G11-12
+                        5  2 1              
+miR160abc     3'..ACCGUAUGUC-CCUCGGUCCGU..5'
+                   ::::: ::: ::::.::::      
+AT4G25610.1   5'..GGGCAU-CAGUGGAGUCAGGAU..3'
+
+mfe:-37.86 mfe_ratio:0.67 type:i tme:I1G11-12
+                        5  2 1              
+miR160abc     3'..ACCGUAUGUC-CCUCGGUCCGU..5'
+                   ::::: ::: ::::.::::      
+AT4G25610.2   5'..GGGCAU-CAGUGGAGUCAGGAU..3'
+
+mfe:-37.86 mfe_ratio:0.67 type:i tme:I1G11-12
+                        5  2 1              
+miR160abc     3'..ACCGUAUGUC-CCUCGGUCCGU..5'
+                   ::::: ::: ::::.::::      
+AT4G25610.3   5'..GGGCAU-CAGUGGAGUCAGGAU..3'
+
+mfe:-37.81 mfe_ratio:0.67 type:i tme:I2G5-6
+                           2     6  5        
+miR160abc     3'..ACCGUAUGUCCCUCGG--UCCGU..5'
+                  ::::::.:. ::.::.  ::::     
+AT5G66140.1   5'..UGGCAUGCGCGGGGCUCAAGGCU..3'
+
+mfe:-37.79 mfe_ratio:0.67 type:x tme:X1G11
+                   0 9       1 9            
+miR160abc     3'..AC-CGUAUGUCCCUCGGUCCGU..5'
+                   : ::.:.::: : :::::::     
+AT1G32010.1   5'..GGCGCGUGCAGAGUGCCAGGCU..3'
+
+mfe:-37.78 mfe_ratio:0.67 type:i tme:I1G11-12
+                    9    5  2 1              
+miR160abc     3'..ACCGUA-UGUC-CCUCGGUCCGU..5'
+                  :::    :::: ::::::::::     
+AT3G11130.1   5'..UGGAUCAACAGCGGAGCCAGGCC..3'
+
+mfe:-37.78 mfe_ratio:0.67 type:ix tme:I2G9-10I1G11-12X1G10
+                           2 1   9            
+miR160abc     3'..ACCGUAUGUC-CC--UCGGUCCGU..5'
+                  ::::::.::: :   :::..:::     
+AT5G21105.1   5'..UGGCAUGCAGAGAUCAGCUGGGCU..3'
+
+mfe:-37.78 mfe_ratio:0.67 type:ix tme:I2G9-10I1G11-12X1G10
+                           2 1   9            
+miR160abc     3'..ACCGUAUGUC-CC--UCGGUCCGU..5'
+                  ::::::.::: :   :::..:::     
+AT5G21105.3   5'..UGGCAUGCAGAGAUCAGCUGGGCU..3'
+
+mfe:-37.74 mfe_ratio:0.67 type:d tme:D2G11-12
+                      7 6   21              
+miR160abc     3'..ACCGU-AUGUCCCUCGGUCCGU..5'
+                  ::::: ::::  ::::::::::    
+AT4G38600.1   5'..UGGCAAUACA--GAGCCAGGCA..3'
+
+mfe:-37.74 mfe_ratio:0.67 type:d tme:D2G11-12
+                      7 6   21              
+miR160abc     3'..ACCGU-AUGUCCCUCGGUCCGU..5'
+                  ::::: ::::  ::::::::::    
+AT4G38600.2   5'..UGGCAAUACA--GAGCCAGGCA..3'
+
+mfe:-37.74 mfe_ratio:0.67 type:d tme:D2G11-12
+                      7 6   21              
+miR160abc     3'..ACCGU-AUGUCCCUCGGUCCGU..5'
+                  ::::: ::::  ::::::::::    
+AT4G38600.3   5'..UGGCAAUACA--GAGCCAGGCA..3'
+
+mfe:-37.71 mfe_ratio:0.67 type:i tme:I1G9-10
+                       6     0 9            
+miR160abc     3'..ACCGUAUGUCCC-UCGGUCCGU..5'
+                  ::::: :..::: ::..:::::    
+AT3G12250.1   5'..UGGCA-AUGGGGCAGUUAGGCA..3'
+
+mfe:-37.71 mfe_ratio:0.67 type:i tme:I1G9-10
+                       6     0 9            
+miR160abc     3'..ACCGUAUGUCCC-UCGGUCCGU..5'
+                  ::::: :..::: ::..:::::    
+AT3G12250.2   5'..UGGCA-AUGGGGCAGUUAGGCA..3'
+
+mfe:-37.71 mfe_ratio:0.67 type:i tme:I1G9-10
+                       6     0 9            
+miR160abc     3'..ACCGUAUGUCCC-UCGGUCCGU..5'
+                  ::::: :..::: ::..:::::    
+AT3G12250.3   5'..UGGCA-AUGGGGCAGUUAGGCA..3'
+
+mfe:-37.71 mfe_ratio:0.67 type:i tme:I1G9-10
+                       6     0 9            
+miR160abc     3'..ACCGUAUGUCCC-UCGGUCCGU..5'
+                  ::::: :..::: ::..:::::    
+AT3G12250.4   5'..UGGCA-AUGGGGCAGUUAGGCA..3'
+
+mfe:-37.71 mfe_ratio:0.67 type:i tme:I1G9-10
+                       6     0 9            
+miR160abc     3'..ACCGUAUGUCCC-UCGGUCCGU..5'
+                  ::::: :..::: ::..:::::    
+AT3G12250.5   5'..UGGCA-AUGGGGCAGUUAGGCA..3'
+
+mfe:-37.71 mfe_ratio:0.67 type:i tme:I1G9-10
+                       6     0 9            
+miR160abc     3'..ACCGUAUGUCCC-UCGGUCCGU..5'
+                  ::::: :..::: ::..:::::    
+AT3G12250.6   5'..UGGCA-AUGGGGCAGUUAGGCA..3'
+
+mfe:-37.71 mfe_ratio:0.67 type:i tme:I1G9-10
+                       6     0 9            
+miR160abc     3'..ACCGUAUGUCCC-UCGGUCCGU..5'
+                  ::::: :..::: ::..:::::    
+AT3G12250.7   5'..UGGCA-AUGGGGCAGUUAGGCA..3'
+
+mfe:-37.70 mfe_ratio:0.67 type:i tme:I1G11-12
+                     8    5  2 1              
+miR160abc     3'..ACCGUA--UGUC-CCUCGGUCCGU..5'
+                   ::.    ::.: :::::::::..    
+AT5G63480.2   5'..CGGUUGUGACGGCGGAGCCAGGUG..3'
+
+mfe:-37.69 mfe_ratio:0.67 type:i tme:I2G13-14
+                         4  3     7          
+miR160abc     3'..ACCGUAUG--UCCCUCGGUCCGU..5'
+                  :::::::.  .::::: :.::      
+AT2G26890.1   5'..UGGCAUAUGAGGGGAGGCGGGAA..3'
+
+mfe:-37.69 mfe_ratio:0.67 type:i tme:I1G11-12
+                     8   5  2 1              
+miR160abc     3'..ACCGUA-UGUC-CCUCGGUCCGU..5'
+                    ::   .::: ::::::::::     
+AT3G51770.1   5'..UAGCCCAGCAGUGGAGCCAGGCU..3'
+
+mfe:-37.69 mfe_ratio:0.67 type:i tme:I1G11-12
+                     8   5  2 1              
+miR160abc     3'..ACCGUA-UGUC-CCUCGGUCCGU..5'
+                    ::   .::: ::::::::::     
+AT3G51770.2   5'..UAGCCCAGCAGUGGAGCCAGGCU..3'
+
+mfe:-37.64 mfe_ratio:0.67 type:i tme:I4G6-7I1G8-9
+                     8  7       9 87    6         
+miR160abc     3'..ACCG--UAUGUCCCU-CG----GUCCGU..5'
+                  ::::  .:::::::: ::    :::::.    
+AT1G02170.1   5'..UGGCUCGUACAGGGAUGCACAGCAGGCG..3'
+
+mfe:-37.54 mfe_ratio:0.66 type:i tme:I1G10-11
+                     8      1 0     4       
+miR160abc     3'..ACCGUAUGUCC-CUCGGUCCGU..5'
+                   :: ::::::: ::::.: :::    
+AT4G21700.1   5'..AGGGAUACAGGUGAGCUAUGCA..3'
+
+mfe:-37.52 mfe_ratio:0.66 type:i tme:I2G8-9
+                           2     8           
+miR160abc     3'..ACCGUAUGUCCCU--CGGUCCGU..5'
+                   :::.:.:::     :::::::     
+AT1G17260.1   5'..AGGCGUGCAGAAAUCGCCAGGCU..3'
+
+mfe:-37.52 mfe_ratio:0.66 type:i tme:I1G8-9I1G10-11
+                     8  7     1 09 8   4 3      
+miR160abc     3'..ACCG--UAUGUCC-CU-CGGUC-CGU..5'
+                   :::  ::::::: :: ::::: :::    
+AT1G51310.1   5'..AGGCUGAUACAGGAGAAGCCAGUGCA..3'
+
+mfe:-37.52 mfe_ratio:0.66 type:i tme:I5G5-6
+                         43      6     5        
+miR160abc     3'..ACCGUAUGUCCCUCGG-----UCCGU..5'
+                   ::.::.  :::::::     ::::.    
+AT1G62990.1   5'..AGGUAUGAUGGGAGCCACCGUAGGCG..3'
+
+mfe:-37.49 mfe_ratio:0.66 type:i tme:I1G11-12
+                      7      6   2 1    6         
+miR160abc     3'..ACCGU------AUGUC-CCUCGGUCCGU..5'
+                   :::.      ::::: ::::. :::::    
+AT5G47220.1   5'..AGGCGAAGCAUUACAGAGGAGUGAGGCA..3'
+
+mfe:-37.45 mfe_ratio:0.66 type:i tme:I1G12-13
+                          3 2       4 3      
+miR160abc     3'..ACCGUAUGU-CCCUCGGUC-CGU..5'
+                    :.::::: ::::::.:: ::     
+AT3G24780.1   5'..AAGUAUACAUGGGAGCUAGAGCU..3'
+
+mfe:-37.44 mfe_ratio:0.66 type:x tme:X1G10
+                    9   8       0             
+miR160abc     3'..ACC---GUAUGUCCCUCGGUCCGU..5'
+                  :::   :.:::.:: .::.:::::    
+AT1G03540.1   5'..UGGAUCCGUACGGGAGGCUAGGCA..3'
+
+mfe:-37.44 mfe_ratio:0.66 type:i tme:I7G8-9I4G13-14
+                         4    3   9       8  5 4       
+miR160abc     3'..ACCGUAUG----UCCCU-------CGGU-CCGU..5'
+                  ::::::.:    :::::       :::: ::::    
+AT2G31970.1   5'..UGGCAUGCAGUAAGGGAGGAGAAGGCCAAGGCA..3'
+
+mfe:-37.41 mfe_ratio:0.66 type:i tme:I2G11-12
+                      7    2  1      4 3      
+miR160abc     3'..ACCGUAUGUC--CCUCGGUC-CGU..5'
+                   ::: ::.::  :::::::: ::     
+AT5G19890.1   5'..AGGCUUAUAGUCGGAGCCAGAGCU..3'
+
+mfe:-37.30 mfe_ratio:0.66 type:ix tme:I1G10-11X2G11-12
+                          3   0             
+miR160abc     3'..ACCGUAUGUCC-CUCGGUCCGU..5'
+                    ::::.::   :.::::::::    
+AT1G66960.1   5'..ACGCAUGCAAACGGGCCAGGCA..3'
+
+mfe:-37.30 mfe_ratio:0.66 type:ix tme:I1G10-11X2G11-12
+                          3   0             
+miR160abc     3'..ACCGUAUGUCC-CUCGGUCCGU..5'
+                    ::::.::   :.::::::::    
+AT1G66960.2   5'..ACGCAUGCAAACGGGCCAGGCA..3'
+
+mfe:-37.30 mfe_ratio:0.66 type:ix tme:I1G10-11X2G11-12
+                          3   0             
+miR160abc     3'..ACCGUAUGUCC-CUCGGUCCGU..5'
+                    ::::.::   :.::::::::    
+AT1G66960.3   5'..ACGCAUGCAAACGGGCCAGGCA..3'
+
+mfe:-37.30 mfe_ratio:0.66 type:ix tme:I1G10-11X2G11-12
+                          3   0             
+miR160abc     3'..ACCGUAUGUCC-CUCGGUCCGU..5'
+                    ::::.::   :.::::::::    
+AT1G66960.4   5'..ACGCAUGCAAACGGGCCAGGCA..3'
+
+mfe:-37.30 mfe_ratio:0.66 type:i tme:I3G11-12
+                         4 2   1              
+miR160abc     3'..ACCGUAUGUC---CCUCGGUCCGU..5'
+                   ::..:. ::   :::::::::.     
+AT2G02148.1   5'..AGGUGUGGAGUUUGGAGCCAGGUU..3'
+
+mfe:-37.30 mfe_ratio:0.66 type:i tme:I3G11-12
+                         4 2   1              
+miR160abc     3'..ACCGUAUGUC---CCUCGGUCCGU..5'
+                   ::..:. ::   :::::::::.     
+AT2G02148.2   5'..AGGUGUGGAGUUUGGAGCCAGGUU..3'
+
+mfe:-37.30 mfe_ratio:0.66 type:i tme:I3G11-12
+                         4 2   1              
+miR160abc     3'..ACCGUAUGUC---CCUCGGUCCGU..5'
+                   ::..:. ::   :::::::::.     
+AT2G02148.4   5'..AGGUGUGGAGUUUGGAGCCAGGUU..3'
+
+mfe:-37.30 mfe_ratio:0.66 type:i tme:I3G11-12
+                         4 2   1              
+miR160abc     3'..ACCGUAUGUC---CCUCGGUCCGU..5'
+                   ::..:. ::   :::::::::.     
+AT2G02148.5   5'..AGGUGUGGAGUUUGGAGCCAGGUU..3'
+
+mfe:-37.29 mfe_ratio:0.66 type:i tme:I1G7-8
+                       65      8 7          
+miR160abc     3'..ACCGUAUGUCCCUC-GGUCCGU..5'
+                  :::::  ::::::: .::::      
+AT5G12910.1   5'..UGGCACUCAGGGAGAUCAGGAA..3'
+
+mfe:-37.24 mfe_ratio:0.66 type:i tme:I1G8-9
+                           2  9 8  5 4       
+miR160abc     3'..ACCGUAUGUCCCU-CGGU-CCGU..5'
+                   ::::::.: ::: :::: :::     
+AT3G09990.1   5'..AGGCAUAUAUGGAAGCCAAGGCU..3'
+
+mfe:-37.21 mfe_ratio:0.66 type:i tme:I2G5-6I1G11-12
+                           2 1   7   5        
+miR160abc     3'..ACCGUAUGUC-CCUCGG--UCCGU..5'
+                    :::::::: ::.::   .::::    
+AT3G48070.1   5'..UAGCAUACAGAGGGGCAUAGGGCA..3'
+
+mfe:-37.14 mfe_ratio:0.66 type:i tme:I3G6-7
+                       6 5       7   65        
+miR160abc     3'..ACCGUA-UGUCCCUCG---GUCCGU..5'
+                  :::::: ::::::::.   : :::     
+AT5G06870.1   5'..UGGCAUCACAGGGAGUAUUCCGGCU..3'
+
+mfe:-37.13 mfe_ratio:0.66 type:i tme:I1G11-12
+                        5  2 1              
+miR160abc     3'..ACCGUAUGUC-CCUCGGUCCGU..5'
+                  :::..: ..: :::::.::::.    
+AT1G48900.1   5'..UGGUGU-UGGCGGAGCUAGGCG..3'
+
+mfe:-37.13 mfe_ratio:0.66 type:i tme:I1G11-12
+                        5  2 1              
+miR160abc     3'..ACCGUAUGUC-CCUCGGUCCGU..5'
+                  :::..: ..: :::::.::::.    
+AT1G48900.2   5'..UGGUGU-UGGCGGAGCUAGGCG..3'
+
+mfe:-37.06 mfe_ratio:0.66 type:i tme:I1G13-14
+                        5  3                
+miR160abc     3'..ACCGUAUG-UCCCUCGGUCCGU..5'
+                    ::::.  ::::::...::::    
+AT1G60650.1   5'..AUGCAUGGAAGGGAGUUGGGCA..3'
+
+mfe:-37.06 mfe_ratio:0.66 type:i tme:I1G13-14
+                        5  3                
+miR160abc     3'..ACCGUAUG-UCCCUCGGUCCGU..5'
+                    ::::.  ::::::...::::    
+AT1G60650.2   5'..AUGCAUGGAAGGGAGUUGGGCA..3'
+
+mfe:-37.06 mfe_ratio:0.66 type:i tme:I1G13-14
+                        5  3                
+miR160abc     3'..ACCGUAUG-UCCCUCGGUCCGU..5'
+                    ::::.  ::::::...::::    
+AT1G60650.3   5'..AUGCAUGGAAGGGAGUUGGGCA..3'
+
+mfe:-37.06 mfe_ratio:0.66 type:i tme:I1G13-14
+                        5  3                
+miR160abc     3'..ACCGUAUG-UCCCUCGGUCCGU..5'
+                    ::::.  ::::::...::::    
+AT1G60650.4   5'..AUGCAUGGAAGGGAGUUGGGCA..3'
+
+mfe:-37.05 mfe_ratio:0.66 type:i tme:I5G11-12
+                     8   4 2     1              
+miR160abc     3'..ACCGUAUGUC-----CCUCGGUCCGU..5'
+                   :: .:. ::     :::::.:::::    
+AT5G41520.1   5'..AGGGGUGGAGCUGGUGGAGCUAGGCA..3'
+
+mfe:-37.05 mfe_ratio:0.66 type:i tme:I5G11-12
+                     8   4 2     1              
+miR160abc     3'..ACCGUAUGUC-----CCUCGGUCCGU..5'
+                   :: .:. ::     :::::.:::::    
+AT5G41520.2   5'..AGGGGUGGAGCUGGUGGAGCUAGGCA..3'
+
+mfe:-37.02 mfe_ratio:0.65 type:i tme:I4G10-11
+                       6  4  1    0             
+miR160abc     3'..ACCGUAU-GUCC----CUCGGUCCGU..5'
+                   ::..:  ::::    :::::::::     
+AT3G53970.1   5'..CGGUGUUCCAGGUUUUGAGCCAGGCC..3'
+
+mfe:-37.02 mfe_ratio:0.65 type:i tme:I4G10-11
+                       6  4  1    0             
+miR160abc     3'..ACCGUAU-GUCC----CUCGGUCCGU..5'
+                   ::..:  ::::    :::::::::     
+AT3G53970.2   5'..CGGUGUUCCAGGUUUUGAGCCAGGCC..3'
+
+mfe:-37.00 mfe_ratio:0.65 type:i tme:I1G11-12
+                           2 1   76         
+miR160abc     3'..ACCGUAUGUC-CCUCGGUCCGU..5'
+                  ::::.:::.: ::::  .::.     
+AT4G00295.1   5'..UGGCGUACGGUGGAGGAGGGUU..3'
+
+mfe:-36.97 mfe_ratio:0.65 type:i tme:I1G8-9I1G11-12
+                      7    6   2 10  8           
+miR160abc     3'..ACCGU----AUGUC-CCU-CGGUCCGU..5'
+                   ::::    ::::: ::  :::::::     
+AT1G58223.1   5'..AGGCACUGUUACAGCGGUUGCCAGGCC..3'
+
+mfe:-36.94 mfe_ratio:0.65 type:x tme:X1G10
+                             0  7   4       
+miR160abc     3'..ACCGUAUGUCCCUCGGU-CCGU..5'
+                   :::::.:::: ::.   ::::    
+AT1G54280.1   5'..AGGCAUGCAGGCAGUAAUGGCA..3'
+
+mfe:-36.94 mfe_ratio:0.65 type:x tme:X1G10
+                             0  7   4       
+miR160abc     3'..ACCGUAUGUCCCUCGGU-CCGU..5'
+                   :::::.:::: ::.   ::::    
+AT1G54280.2   5'..AGGCAUGCAGGCAGUAAUGGCA..3'
+
+mfe:-36.94 mfe_ratio:0.65 type:x tme:X1G10
+                             0  7   4       
+miR160abc     3'..ACCGUAUGUCCCUCGGU-CCGU..5'
+                   :::::.:::: ::.   ::::    
+AT1G54280.3   5'..AGGCAUGCAGGCAGUAAUGGCA..3'
+
+mfe:-36.92 mfe_ratio:0.65 type:i tme:I1G7-8
+                        54     8 7          
+miR160abc     3'..ACCGUAUGUCCCUC-GGUCCGU..5'
+                   ::..:  :::::: :..::::    
+AT2G01008.1   5'..GGGUGUUGAGGGAGUCUGGGCA..3'
+
+mfe:-36.91 mfe_ratio:0.65 type:i tme:I2G5-6I4G12-13
+                          3    2     6  5        
+miR160abc     3'..ACCGUAUGU----CCCUCGG--UCCGU..5'
+                  :::..:::.    ::::::.  :::::    
+AT5G27730.1   5'..UGGUGUACGUGAUGGGAGCUGAAGGCA..3'
+
+mfe:-36.91 mfe_ratio:0.65 type:i tme:I2G5-6I4G12-13
+                          3    2     6  5        
+miR160abc     3'..ACCGUAUGU----CCCUCGG--UCCGU..5'
+                  :::..:::.    ::::::.  :::::    
+AT5G27730.2   5'..UGGUGUACGUGAUGGGAGCUGAAGGCA..3'
+
+mfe:-36.91 mfe_ratio:0.65 type:i tme:I2G5-6I4G12-13
+                          3    2     6  5        
+miR160abc     3'..ACCGUAUGU----CCCUCGG--UCCGU..5'
+                  :::..:::.    ::::::.  :::::    
+AT5G27730.3   5'..UGGUGUACGUGAUGGGAGCUGAAGGCA..3'
+
+mfe:-36.91 mfe_ratio:0.65 type:i tme:I2G5-6I4G12-13
+                          3    2     6  5        
+miR160abc     3'..ACCGUAUGU----CCCUCGG--UCCGU..5'
+                  :::..:::.    ::::::.  :::::    
+AT5G27730.4   5'..UGGUGUACGUGAUGGGAGCUGAAGGCA..3'
+
+mfe:-36.91 mfe_ratio:0.65 type:i tme:I2G5-6I4G12-13
+                          3    2     6  5        
+miR160abc     3'..ACCGUAUGU----CCCUCGG--UCCGU..5'
+                  :::..:::.    ::::::.  :::::    
+AT5G27730.5   5'..UGGUGUACGUGAUGGGAGCUGAAGGCA..3'
+
+mfe:-36.87 mfe_ratio:0.65 type:i tme:I3G7-8
+                       6       8   7          
+miR160abc     3'..ACCGUAUGUCCCUC---GGUCCGU..5'
+                  ::::: :.::::.:   :::::.     
+ATCG00150.1   5'..UGGCAAAUAGGGGGUUUCCAGGUC..3'
+
