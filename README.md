@@ -6,4 +6,4 @@ USAGE
     <library> : FASTA formatted (.fa or .fasta) library file.
 
 TEST
-    perl etmfinder.pl -q mirna/miR159.fa -l library/
+    perl etmfinder.pl -q mirna/ath_miR159a.fa -l library/testlib_ath_miR159.fa
