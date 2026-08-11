@@ -3,12 +3,12 @@
 To run `etmfinder`, use the following command:
 
 ```bash
-perl etmfinder.pl -q <miRNA_FILE> -l <LIBRARY_FILE>
+perl etmfinder.pl -q <MIRNA_FILE> -l <LIBRARY_FILE>
 ```
 
 ### Arguments
 
-- `<miRNA_FILE>`: A FASTA-formatted miRNA sequence file (`.fa` or `.fasta`).
+- `<MIRNA_FILE>`: A FASTA-formatted miRNA sequence file (`.fa` or `.fasta`).
 - `<LIBRARY_FILE>`: A FASTA-formatted transcript library file (`.fa` or `.fasta`).
 
 ## Example
