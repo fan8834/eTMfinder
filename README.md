@@ -1,11 +1,18 @@
-USAGE
+## Usage
 
-  Usage: perl etmfinder.pl -q <mirna> -l <library>
-  
-  <mirna> : FASTA formatted (.fa or .fasta) mirna file.
+To run `etmfinder`, use the following command:
 
-  <library> : FASTA formatted (.fa or .fasta) library file.
+```bash
+perl etmfinder.pl -q <miRNA_FILE> -l <LIBRARY_FILE>
+```
 
-TEST
+### Arguments
 
-  perl etmfinder.pl -q mirna/ath_miR159a.fa -l library/testlib_ath_miR159.fa
+- `<miRNA_FILE>`: A FASTA-formatted miRNA sequence file (`.fa` or `.fasta`).
+- `<LIBRARY_FILE>`: A FASTA-formatted transcript library file (`.fa` or `.fasta`).
+
+## Example
+
+```bash
+perl etmfinder.pl -q mirna/ath_miR159a.fa -l library/testlib_ath_miR159.fa
+```
